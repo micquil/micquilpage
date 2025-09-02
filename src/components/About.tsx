@@ -25,14 +25,14 @@ const About = () => {
             <Card className="overflow-hidden">
               <div className="aspect-square bg-gradient-to-br from-primary/10 to-primary/5 flex items-center justify-center">
                 <span className="text-muted-foreground">Your Photo Here</span>
-                {/* Replace with actual image:
+                Replace with actual image:
                 <Image
-                  src="/your-photo.jpg"
+                  src="/images/image.jpg"
                   alt="Profile"
                   fill
                   className="object-cover"
                 />
-                */}
+               
               </div>
             </Card>
           </div>
